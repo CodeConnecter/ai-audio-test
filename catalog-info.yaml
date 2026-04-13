@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: ai-audio-test-1
+  title: "ai-audio-test-1"
+  description: An AI-powered audio transcription application
+  tags: [ai, python, whisper, asr, transcription, streamlit]
+  annotations:
+    github.com/project-slug: testdemorepo/ai-audio-test-1
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: ai-audio-test-1
+    backstage.io/kubernetes-namespace: development
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/application
+  system: builder
